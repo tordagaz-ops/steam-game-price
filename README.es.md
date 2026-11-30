@@ -3,6 +3,7 @@
 [![MCP](https://img.shields.io/badge/MCP-compatible-1f6feb)](https://modelcontextprotocol.io)
 [![Python](https://img.shields.io/badge/python-3.10%2B-3776ab)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![ci](https://github.com/tordagaz-ops/steam-game-price/actions/workflows/ci.yml/badge.svg)](https://github.com/tordagaz-ops/steam-game-price/actions/workflows/ci.yml)
 
 Pregúntale a tu asistente de IA «¿cuánto cuesta ELDEN RING en Turquía ahora
 mismo?» y obtén el precio real de la tienda, en la moneda real, con el descuento

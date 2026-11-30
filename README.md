@@ -3,6 +3,7 @@
 [![MCP](https://img.shields.io/badge/MCP-compatible-1f6feb)](https://modelcontextprotocol.io)
 [![Python](https://img.shields.io/badge/python-3.10%2B-3776ab)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![ci](https://github.com/tordagaz-ops/steam-game-price/actions/workflows/ci.yml/badge.svg)](https://github.com/tordagaz-ops/steam-game-price/actions/workflows/ci.yml)
 
 Ask your AI assistant "how much is ELDEN RING in Turkey right now?" and get the
 actual store price, in the actual currency, with the actual discount.
