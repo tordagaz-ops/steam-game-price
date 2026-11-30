@@ -13,7 +13,7 @@ import pytest
 from .helpers import ELDEN_RING
 from .mcp_stdio import StdioServer
 
-pytestmark = pytest.mark.e2e
+pytestmark = [pytest.mark.e2e, pytest.mark.live]
 
 
 def body(raw: dict) -> dict:
